@@ -28,8 +28,10 @@ La estructura del directorio local y de GitHub está organizada de la siguiente 
 
 ```text
 Proyecto Datos_Customer Churn Prediction for Digital Banking/
-├── .gitignore                     # Archivo para excluir archivos del control de versiones (actualizado)
+├── .gitignore                     # Archivo para excluir archivos del control de versiones
 ├── README.md                      # Documentación del proyecto (este archivo)
+├── app/
+│   └── app.py                     # Aplicación del Dashboard interactivo en Streamlit
 ├── data/
 │   └── churn.csv                  # Dataset oficial extraído de Kaggle (Telco Customer Churn)
 ├── notebooks/
@@ -55,13 +57,22 @@ El proyecto utiliza el siguiente ecosistema de herramientas:
 ## 🚀 Cómo Empezar
 
 ### 1. Requisitos Previos
-Asegúrate de tener instalado Python en tu sistema.
+Asegúrate de tener instalado Python y las librerías necesarias (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, `streamlit`) en tu entorno de desarrollo.
 
-### 2. Abrir el Notebook en VS Code
+### 2. Ejecutar el Dashboard Interactivo (Streamlit)
+Para ver los datos y usar la calculadora predictiva:
+1. Abre tu terminal en la carpeta del proyecto.
+2. Ejecuta el comando:
+   ```bash
+   streamlit run app/app.py
+   ```
+3. La aplicación se abrirá automáticamente en tu navegador web.
+
+### 3. Abrir el Notebook en VS Code
 1. Abre **Visual Studio Code**.
 2. Selecciona **File > Open Folder...** y abre el directorio del proyecto.
 3. Abre el archivo [churn_prediction.ipynb](file:///notebooks/churn_prediction.ipynb).
-4. Selecciona tu entorno virtual (`.venv` o la instalación de Python que tiene `pandas` e `ipykernel`) en la esquina superior derecha de VS Code como el **Jupyter Kernel**.
+4. Selecciona tu entorno de Python (donde instalaste las librerías) en la esquina superior derecha de VS Code como el **Jupyter Kernel**.
 5. ¡Empieza a ejecutar las celdas una por una!
 
 ---
@@ -89,5 +100,5 @@ Asegúrate de tener instalado Python en tu sistema.
 - Extracción de coeficientes de influencia (¿qué variables aumentan o disminuyen el riesgo de fuga?).
 - Creación de planes de retención basados en datos.
 
-### Fase 5: Dashboard Interactivo (Próximamente)
-- Creación de una aplicación web interactiva utilizando **Streamlit** para visualizar las predicciones y jugar con el modelo en tiempo real.
+### Fase 5: Dashboard Interactivo (Completado)
+- Creación de una aplicación web interactiva en [app.py](file:///app/app.py) utilizando **Streamlit** para visualizar las predicciones y jugar con el modelo en tiempo real.
